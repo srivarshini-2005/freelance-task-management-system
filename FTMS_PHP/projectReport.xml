@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projects>
+  <project>
+    <task_id>4</task_id>
+    <title>Logo Design for Tech Startup</title>
+    <description>We need a modern and creative logo for our AI-based startup. Deliverables should include high-resolution files, source files, and social media kit.&#13;
+&#13;
+</description>
+    <budget>8000</budget>
+    <category>UI / UX Design</category>
+    <bids/>
+  </project>
+  <project>
+    <task_id>3</task_id>
+    <title>E-commerce Website Development</title>
+    <description>Looking for an experienced developer to build a responsive e-commerce website with product listing, cart, payment gateway integration, and admin panel. Should be mobile-friendly and SEO optimized.&#13;
+</description>
+    <budget>45000</budget>
+    <category>Web Development</category>
+    <bids>
+      <bid>
+        <freelancer>ananya342@gmail.com</freelancer>
+        <amount>40000</amount>
+        <status>ACCEPTED</status>
+      </bid>
+    </bids>
+  </project>
+</projects>

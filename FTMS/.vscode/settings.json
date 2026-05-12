@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "src",
+        "WEB-INF\\classes"
+    ],
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Srivarshini S\\Downloads\\apache-tomcat-9.0.113\\apache-tomcat-9.0.113\\lib\\servlet-api.jar"
+    ]
+}
